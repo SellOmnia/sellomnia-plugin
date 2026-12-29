@@ -1,7 +1,7 @@
 {
   "name": "sellomnia",
-  "version": "1.0.1",
-  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
+  "version": "1.0.2",
+  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
   "author": {
     "name": "Sellomnia",
     "email": "support@sellomnia.com",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Sellomnia",
     "shortDescription": "Manage Mercado Libre listings",
-    "longDescription": "Sellomnia is an ERP for sellers on Mercado Libre. Connect your Sellomnia account and ask for work on your own products, in any language.\n\n- Claim collected products into your stores, complete the drafts and publish them.\n- Raise or lower prices, restock, and pause or reactivate many published listings at once.\n- Translate and rewrite titles and descriptions in Brazilian Portuguese or Spanish.\n- Look up stores, drafts, listings, categories and the history of changes.\n\nChanges are saved at once, and changes to published listings are live on Mercado Libre right away. Sellomnia keeps the old values in the history of changes for 90 days. The plugin cannot close or delete listings, add pictures or handle orders.\n\nYou need a Sellomnia account with a Mercado Libre store connected to it. When you connect, you choose what the assistant may do. Sellomnia is an independent product and is not made or endorsed by Mercado Libre.",
+    "longDescription": "Sellomnia is an ERP for sellers on Mercado Libre. Connect your Sellomnia account and ask for work on your own products, in any language.\n\n- Claim collected products into your stores, complete the drafts and publish them.\n- Raise or lower prices, restock, and pause or reactivate many published listings at once.\n- Correct options, seller SKUs, barcodes, brand and pictures of published listings.\n- Translate and rewrite titles and descriptions in Brazilian Portuguese or Spanish.\n- Look up stores, drafts, listings, categories and the history of changes.\n\nChanges are saved at once, and changes to published listings are live on Mercado Libre right away. Sellomnia keeps the old values in the history of changes for 90 days. The plugin cannot close or delete listings, add new pictures or handle orders.\n\nYou need a Sellomnia account with a Mercado Libre store connected to it. When you connect, you choose what the assistant may do. Sellomnia is an independent product and is not made or endorsed by Mercado Libre.",
     "developerName": "Sellomnia",
     "category": "Business & Operations",
     "capabilities": [
@@ -103,15 +103,15 @@
         "commerce_description": "The plugin manages the seller's own listings. It does not sell anything to the user and processes no payments."
       },
       "publication": {
-        "release_notes": "First release: publish collected products, change prices and stock in bulk, and translate titles and descriptions.",
+        "release_notes": "First release: publish collected products, change prices and stock in bulk, correct published listings, and translate titles and descriptions.",
         "translations": {
           "pt-BR": {
             "subtitle": "Anúncios no Mercado Livre",
-            "description": "O Sellomnia é um ERP para quem vende no Mercado Livre. Conecte a sua conta do Sellomnia e peça tarefas sobre os seus próprios produtos, em qualquer idioma.\n\n- Envie produtos coletados para as suas lojas, complete os rascunhos e publique.\n- Aumente ou reduza preços, reponha o estoque e pause ou reative vários anúncios de uma vez.\n- Traduza e reescreva títulos e descrições em português do Brasil ou espanhol.\n- Consulte lojas, rascunhos, anúncios, categorias e o histórico de alterações.\n\nAs alterações são salvas na hora, e as dos anúncios publicados já valem no Mercado Livre. O Sellomnia guarda os valores anteriores no histórico por 90 dias. O plugin não encerra nem exclui anúncios, não adiciona imagens e não trata de pedidos.\n\nVocê precisa de uma conta do Sellomnia com uma loja do Mercado Livre conectada. Ao conectar, você escolhe o que o assistente pode fazer. O Sellomnia é um produto independente, não criado nem endossado pelo Mercado Livre."
+            "description": "O Sellomnia é um ERP para quem vende no Mercado Livre. Conecte a sua conta do Sellomnia e peça tarefas sobre os seus próprios produtos, em qualquer idioma.\n\n- Envie produtos coletados para as suas lojas, complete os rascunhos e publique.\n- Aumente ou reduza preços, reponha o estoque e pause ou reative vários anúncios de uma vez.\n- Corrija variações, SKUs, códigos de barras, marca e fotos dos anúncios publicados.\n- Traduza e reescreva títulos e descrições em português do Brasil ou espanhol.\n- Consulte lojas, rascunhos, anúncios, categorias e o histórico de alterações.\n\nAs alterações são salvas na hora, e as dos anúncios publicados já valem no Mercado Livre. O Sellomnia guarda os valores anteriores no histórico por 90 dias. O plugin não encerra nem exclui anúncios, não adiciona imagens novas e não trata de pedidos.\n\nVocê precisa de uma conta do Sellomnia com uma loja do Mercado Livre conectada. Ao conectar, você escolhe o que o assistente pode fazer. O Sellomnia é um produto independente, não criado nem endossado pelo Mercado Livre."
           },
           "zh-CN": {
             "subtitle": "管理美客多商品和刊登",
-            "description": "Sellomnia 是给美客多卖家用的 ERP。连接您的 Sellomnia 账号，用平时说话的方式处理自己的商品，用什么语言都可以。\n\n- 把采集的商品认领到店铺，补全草稿并发布。\n- 批量涨价、降价、补库存，下架或重新上架在线产品。\n- 把标题和描述翻译、改写成巴西葡萄牙语或西班牙语。\n- 查询店铺、草稿、在线产品、类目和改动记录。\n\n修改会马上保存，在线产品的修改会马上在美客多生效，旧值在改动记录里保留 90 天。不能关闭或删除刊登，不能添加图片，也不处理订单。\n\n需要有 Sellomnia 账号，并且已经授权美客多店铺。连接时由您选择允许 AI 做什么。Sellomnia 是独立的产品，与美客多官方没有关系。"
+            "description": "Sellomnia 是给美客多卖家用的 ERP。连接您的 Sellomnia 账号，用平时说话的方式处理自己的商品，用什么语言都可以。\n\n- 把采集的商品认领到店铺，补全草稿并发布。\n- 批量涨价、降价、补库存，下架或重新上架在线产品。\n- 修改在线产品的规格、商家 SKU、条码、品牌和图片。\n- 把标题和描述翻译、改写成巴西葡萄牙语或西班牙语。\n- 查询店铺、草稿、在线产品、类目和改动记录。\n\n修改会马上保存，在线产品的修改会马上在美客多生效，旧值在改动记录里保留 90 天。不能关闭或删除刊登，不能添加新图片，也不处理订单。\n\n需要有 Sellomnia 账号，并且已经授权美客多店铺。连接时由您选择允许 AI 做什么。Sellomnia 是独立的产品，与美客多官方没有关系。"
           }
         }
       }

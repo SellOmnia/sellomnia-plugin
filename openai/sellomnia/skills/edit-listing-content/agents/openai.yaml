@@ -1,0 +1,4 @@
+interface:
+  display_name: "Correct published listings"
+  short_description: "SKU, barcode, options, pictures"
+  default_prompt: "Fill in the missing seller SKUs of my published listings."

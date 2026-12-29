@@ -1,6 +1,6 @@
 {
   "name": "sellomnia",
-  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
+  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
   "owner": {
     "name": "Sellomnia",
     "email": "support@sellomnia.com",
@@ -10,7 +10,7 @@
     {
       "name": "sellomnia",
       "source": "./claude/sellomnia",
-      "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account."
+      "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account."
     }
   ]
 }

@@ -10,6 +10,7 @@ Sellomnia is an ERP for sellers on Mercado Libre. This plugin connects your own 
 | --- | --- | --- |
 | `collect-to-listing` | Claims collected products into your stores, completes the drafts and publishes them | "Publish the products I collected yesterday in my Brazilian store" |
 | `bulk-price-and-stock` | Changes prices and stock of many published listings, pauses and reactivates them | "Restock every listing with fewer than 5 units to 50" |
+| `edit-listing-content` | Corrects options, seller SKUs, barcodes, brand and pictures of published listings | "Fill in the missing seller SKUs from this list" |
 | `localize-listing-text` | Writes titles and descriptions in Brazilian Portuguese or Spanish | "Translate the titles of my drafts into Portuguese" |
 
 ## Install
@@ -24,7 +25,7 @@ In Claude Code, run this command, then `/mcp` to sign in to Sellomnia:
 
 You need a Sellomnia account with a Mercado Libre store connected to it. When you connect the plugin, your browser opens Sellomnia: sign in, choose what the assistant may do, and select **Allow**. You can stop the connection in Sellomnia at any time.
 
-Changes are saved at once. Published listings and changes to them are live on Mercado Libre right away. Sellomnia keeps a history of the changes with the old values for 90 days. The plugin cannot close or delete listings, add pictures or handle orders.
+Changes are saved at once. Published listings and changes to them are live on Mercado Libre right away. Sellomnia keeps a history of the changes with the old values for 90 days. The plugin cannot close or delete listings, add new pictures or handle orders.
 
 ## Data
 
@@ -40,6 +41,7 @@ O Sellomnia é um ERP para quem vende no Mercado Livre. Este plugin conecta a su
 
 - "Publique na minha loja os produtos que coletei ontem"
 - "Aumente em 5% o preço de todos os anúncios da loja"
+- "Coloque o SKU que está faltando nestes anúncios"
 - "Traduza os títulos dos meus rascunhos para o português"
 
 Para instalar no Claude Code, execute este comando e depois `/mcp` para entrar no Sellomnia:
@@ -58,6 +60,7 @@ Sellomnia 是给美客多卖家用的 ERP。这个插件把您自己的 Sellomni
 
 - “把昨天采集的商品上架到我的巴西店”
 - “库存低于 5 件的都补到 50 件”
+- “按这份表把在线产品的商家 SKU 补上”
 - “把草稿的标题翻译成葡萄牙语”
 
 在 Claude Code 里安装：输入下面的命令，再输入 `/mcp` 登录 Sellomnia。
