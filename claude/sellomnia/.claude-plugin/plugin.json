@@ -1,8 +1,7 @@
 {
   "name": "sellomnia",
   "displayName": "Sellomnia",
-  "version": "1.0.3",
-  "icon": "./.claude-plugin/icon.png",
+  "version": "1.0.4",
   "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
   "author": {
     "name": "Sellomnia",
