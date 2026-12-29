@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish collected products"
+  short_description: "Claim, complete and publish"
+  default_prompt: "Publish the products I collected yesterday in my store."

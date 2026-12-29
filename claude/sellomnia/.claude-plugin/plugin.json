@@ -1,0 +1,13 @@
+{
+  "name": "sellomnia",
+  "displayName": "Sellomnia",
+  "version": "1.0.0",
+  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
+  "author": {
+    "name": "Sellomnia",
+    "email": "support@sellomnia.com",
+    "url": "https://sellomnia.com/en/"
+  },
+  "homepage": "https://sellomnia.com/en/",
+  "keywords": ["mercado-libre", "ecommerce", "listings", "erp", "pricing", "inventory", "translation"]
+}

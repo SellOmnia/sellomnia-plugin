@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sellomnia": {
+      "type": "http",
+      "url": "https://app.sellomnia.com/mcp"
+    }
+  }
+}

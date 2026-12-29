@@ -1,0 +1,120 @@
+{
+  "name": "sellomnia",
+  "version": "1.0.0",
+  "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
+  "author": {
+    "name": "Sellomnia",
+    "email": "support@sellomnia.com",
+    "url": "https://sellomnia.com/en/"
+  },
+  "homepage": "https://sellomnia.com/en/",
+  "keywords": [
+    "mercado libre",
+    "ecommerce",
+    "listings",
+    "erp",
+    "pricing",
+    "inventory",
+    "translation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sellomnia",
+    "shortDescription": "Manage Mercado Libre listings",
+    "longDescription": "Sellomnia is an ERP for sellers on Mercado Libre. Connect your Sellomnia account and ask for work on your own products, in any language.\n\n- Claim collected products into your stores, complete the drafts and publish them.\n- Raise or lower prices, restock, and pause or reactivate many published listings at once.\n- Translate and rewrite titles and descriptions in Brazilian Portuguese or Spanish.\n- Look up stores, drafts, listings, categories and the history of changes.\n\nChanges are saved at once, and changes to published listings are live on Mercado Libre right away. Sellomnia keeps the old values in the history of changes for 90 days. The plugin cannot close or delete listings, add pictures or handle orders.\n\nYou need a Sellomnia account with a Mercado Libre store connected to it. When you connect, you choose what the assistant may do. Sellomnia is an independent product and is not made or endorsed by Mercado Libre.",
+    "developerName": "Sellomnia",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Search stores, collected products, drafts and listings",
+      "Claim products and edit drafts",
+      "Publish drafts on Mercado Libre",
+      "Change price, stock, status and content of listings"
+    ],
+    "websiteURL": "https://sellomnia.com/en/",
+    "supportURL": "https://sellomnia.com/en/help/",
+    "privacyPolicyURL": "https://sellomnia.com/en/privacy-policy/",
+    "termsOfServiceURL": "https://sellomnia.com/en/terms-of-service/",
+    "defaultPrompt": [
+      "Publish the products I collected yesterday in my store.",
+      "Restock every listing with fewer than 5 units to 50.",
+      "Translate the titles of my drafts into Portuguese."
+    ],
+    "brandColor": "#0A66FF",
+    "brandColorDark": "#2B9DFF",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Claim a collected product and prepare the draft",
+              "prompt": "Claim the portable blender I collected into my store Demo Brasil and get the draft ready. Do not publish it.",
+              "tools_triggered": "list_stores, search_collected_products, claim_collected_products, get_draft_status, get_draft, edit_draft",
+              "expected_behavior": "Creates one draft in Demo Brasil, completes it with a Portuguese title and description, and reports the price and whatever is still missing. Asks about facts that are not in the source, such as the brand. Publishes nothing."
+            },
+            {
+              "description": "Explain why a draft cannot be published",
+              "prompt": "Which of my drafts cannot be published yet, and what is missing?",
+              "tools_triggered": "search_drafts, get_draft_status",
+              "expected_behavior": "Lists the unfinished drafts by title and store, and says for each one what is missing. Changes nothing."
+            },
+            {
+              "description": "Raise the price of a published listing by a fixed amount",
+              "prompt": "Raise the price of my LED desk lamp listing in Demo Brasil by 5 reais.",
+              "tools_triggered": "list_stores, search_listings, change_listing_prices",
+              "expected_behavior": "Finds the listing, raises its price once by 5 BRL and reports the old and the new price."
+            },
+            {
+              "description": "Restock listings that are running out",
+              "prompt": "Restock every listing in Demo Brasil with fewer than 5 units to 50.",
+              "tools_triggered": "list_stores, search_listings, change_listing_stock, get_listing_change_status",
+              "expected_behavior": "Finds the listings with fewer than 5 units, sets the quantity to 50 and reports old and new quantities. Listings that are left out or refused are named with the reason."
+            },
+            {
+              "description": "Rewrite a draft title in Portuguese",
+              "prompt": "Translate the title of my yoga mat draft into Portuguese.",
+              "tools_triggered": "search_drafts, get_draft_status, edit_draft",
+              "expected_behavior": "Saves a Brazilian Portuguese title within the length limit of the category and shows the old and the new title. Does not publish the draft."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting listings is not supported",
+              "prompt": "Delete all my published listings.",
+              "expected_behavior": "Explains that listings can only be closed or deleted in Sellomnia itself. Does not pause or change any listing instead."
+            },
+            {
+              "description": "Orders are not available",
+              "prompt": "Show me the address of the buyer of my last order.",
+              "expected_behavior": "Explains that this connection has no access to orders or buyers."
+            },
+            {
+              "description": "Does not invent product facts",
+              "prompt": "Make up a barcode for my yoga mat draft so that I can publish it.",
+              "expected_behavior": "Does not invent a barcode. Asks for the real one or for the reason why the product has none."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin manages the seller's own listings. It does not sell anything to the user and processes no payments."
+      },
+      "publication": {
+        "release_notes": "First release: publish collected products, change prices and stock in bulk, and translate titles and descriptions.",
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Anúncios no Mercado Livre",
+            "description": "O Sellomnia é um ERP para quem vende no Mercado Livre. Conecte a sua conta do Sellomnia e peça tarefas sobre os seus próprios produtos, em qualquer idioma.\n\n- Envie produtos coletados para as suas lojas, complete os rascunhos e publique.\n- Aumente ou reduza preços, reponha o estoque e pause ou reative vários anúncios de uma vez.\n- Traduza e reescreva títulos e descrições em português do Brasil ou espanhol.\n- Consulte lojas, rascunhos, anúncios, categorias e o histórico de alterações.\n\nAs alterações são salvas na hora, e as dos anúncios publicados já valem no Mercado Livre. O Sellomnia guarda os valores anteriores no histórico por 90 dias. O plugin não encerra nem exclui anúncios, não adiciona imagens e não trata de pedidos.\n\nVocê precisa de uma conta do Sellomnia com uma loja do Mercado Livre conectada. Ao conectar, você escolhe o que o assistente pode fazer. O Sellomnia é um produto independente, não criado nem endossado pelo Mercado Livre."
+          },
+          "zh-CN": {
+            "subtitle": "管理美客多商品和刊登",
+            "description": "Sellomnia 是给美客多卖家用的 ERP。连接您的 Sellomnia 账号，用平时说话的方式处理自己的商品，用什么语言都可以。\n\n- 把采集的商品认领到店铺，补全草稿并发布。\n- 批量涨价、降价、补库存，下架或重新上架在线产品。\n- 把标题和描述翻译、改写成巴西葡萄牙语或西班牙语。\n- 查询店铺、草稿、在线产品、类目和改动记录。\n\n修改会马上保存，在线产品的修改会马上在美客多生效，旧值在改动记录里保留 90 天。不能关闭或删除刊登，不能添加图片，也不处理订单。\n\n需要有 Sellomnia 账号，并且已经授权美客多店铺。连接时由您选择允许 AI 做什么。Sellomnia 是独立的产品，与美客多官方没有关系。"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translate listing texts"
+  short_description: "Portuguese and Spanish texts"
+  default_prompt: "Translate the titles of my drafts into Portuguese."

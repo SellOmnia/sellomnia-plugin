@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change prices and stock"
+  short_description: "Update many listings at once"
+  default_prompt: "Restock every listing with fewer than 5 units to 50."
