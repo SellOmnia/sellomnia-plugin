@@ -1,7 +1,7 @@
 {
   "name": "sellomnia",
   "displayName": "Sellomnia",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "icon": "./.claude-plugin/icon.png",
   "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
   "author": {
@@ -10,5 +10,10 @@
     "url": "https://sellomnia.com/en/"
   },
   "homepage": "https://sellomnia.com/en/",
+  "privacyPolicyUrl": "https://sellomnia.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://sellomnia.com/en/terms-of-service/",
+  "supportUrl": "https://sellomnia.com/en/help/",
+  "documentationUrl": "https://sellomnia.com/en/help/connect-ai-app/",
+  "repository": "https://github.com/SellOmnia/sellomnia-plugin",
   "keywords": ["mercado-libre", "ecommerce", "listings", "erp", "pricing", "inventory", "translation"]
 }

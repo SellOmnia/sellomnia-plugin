@@ -1,6 +1,6 @@
 {
   "name": "sellomnia",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Work on your Sellomnia products in a conversation: turn collected products into Mercado Libre listings, change prices and stock in bulk, correct SKUs, barcodes, options and pictures of published listings, and translate titles and descriptions into Portuguese or Spanish. Needs a Sellomnia account.",
   "author": {
     "name": "Sellomnia",
@@ -32,7 +32,7 @@
       "Change price, stock, status and content of listings"
     ],
     "websiteURL": "https://sellomnia.com/en/",
-    "supportURL": "https://sellomnia.com/en/help/",
+    "supportURL": "https://sellomnia.com/en/help/connect-ai-app/",
     "privacyPolicyURL": "https://sellomnia.com/en/privacy-policy/",
     "termsOfServiceURL": "https://sellomnia.com/en/terms-of-service/",
     "defaultPrompt": [

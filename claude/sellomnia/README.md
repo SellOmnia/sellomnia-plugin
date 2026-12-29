@@ -31,7 +31,7 @@ Changes are saved at once. Published listings and changes to them are live on Me
 
 The plugin contains only instructions and the address of the Sellomnia server, `https://app.sellomnia.com/mcp`. It runs no code on your computer and contains no credentials. The assistant sends the search words, product ids and new values it needs for a task to that server, and receives the product, draft, listing and store data that your Sellomnia account may see. Sellomnia passes changes to your listings on to Mercado Libre.
 
-[Privacy policy](https://sellomnia.com/en/privacy-policy/) · [Terms of service](https://sellomnia.com/en/terms-of-service/) · [Help](https://sellomnia.com/en/help/) · support@sellomnia.com
+[Privacy policy](https://sellomnia.com/en/privacy-policy/) · [Terms of service](https://sellomnia.com/en/terms-of-service/) · [Help](https://sellomnia.com/en/help/connect-ai-app/) · support@sellomnia.com
 
 Sellomnia is an independent product and is not made or endorsed by Mercado Libre.
 
@@ -52,7 +52,7 @@ Para instalar no Claude Code, execute este comando e depois `/mcp` para entrar n
 
 Para começar, você precisa de uma conta do Sellomnia com uma loja do Mercado Livre conectada. Ao conectar, o navegador abre o Sellomnia: entre, escolha o que ele pode fazer e clique em **Permitir**. As alterações são salvas na hora, e as dos anúncios publicados já valem no Mercado Livre. O histórico guarda os valores anteriores por 90 dias.
 
-[Política de privacidade](https://sellomnia.com/pt-br/privacy-policy/) · [Ajuda](https://sellomnia.com/pt-br/help/)
+[Política de privacidade](https://sellomnia.com/pt-br/privacy-policy/) · [Ajuda](https://sellomnia.com/pt-br/help/conectar-app-de-ia/)
 
 ## 简体中文
 
@@ -71,4 +71,4 @@ Sellomnia 是给美客多卖家用的 ERP。这个插件把您自己的 Sellomni
 
 开始之前，要有 Sellomnia 账号，并且已经授权美客多店铺。连接时浏览器会打开 Sellomnia，登录后勾选允许 AI 做的事，再点**允许**。修改会马上保存，在线产品的修改会马上在美客多生效，旧值在改动记录里保留 90 天。
 
-[隐私政策](https://sellomnia.com/zh-cn/privacy-policy/) · [帮助](https://sellomnia.com/zh-cn/help/)
+[隐私政策](https://sellomnia.com/zh-cn/privacy-policy/) · [帮助](https://sellomnia.com/zh-cn/help/connect-ai-app/)
